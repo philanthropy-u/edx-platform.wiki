@@ -2,7 +2,8 @@
 To enable team configuration for any course. 
 Go to Studio -> Course -> Settings -> Advanced Settings -> Teams Configuration, and paste the following JSON text.
 
-```{
+```
+{
     "topics": [
         {
             "id": "AsiaPacific",
@@ -31,4 +32,5 @@ Go to Studio -> Course -> Settings -> Advanced Settings -> Teams Configuration, 
         }
     ],
     "max_team_size": 8
-}```
+}
+```
