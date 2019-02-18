@@ -5,3 +5,20 @@ We need to make few changes in our core to meet the AC of [LP-1257](https://phil
 1. common/lib/xmodule/xmodule/js/src/html/edit.coffee **(add heading1, heading2, custom body classes, plugins and enabled menubar)** 
 2. common/static/css/tinymce-content-philu-overrides.css **(add new custom file)**
 3. cms/envs/common.py **(link above .css file to tinymce pipeline)**
+
+## SSO integrations
+
+* **lms/static/js/student_account/views/LoginView.js(167),**
+* **lms/static/js/student_account/views/RegisterView.js(118)**
+* **lms/templates/student_account/form_status.underscore(1)**
+* **openedx/core/djangoapps/user_api/views.py(113)**
+
+We had to customize these files to customize(both the text and the styling) messages on Login and Registration pages in the case where the user continues using facebook and doesn't have a corresponding Philu account.
+REF:  [LP-1270](https://philanthropyu.atlassian.net/browse/LP-1270),  [LP-1272](https://philanthropyu.atlassian.net/browse/LP-1272)
+
+
+
+
+
+
+
