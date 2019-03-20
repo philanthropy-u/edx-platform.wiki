@@ -18,8 +18,14 @@ REF:  [LP-1270](https://philanthropyu.atlassian.net/browse/LP-1270),  [LP-1272](
 
 * **common/djangoapps/third_party_auth/pipeline.py(105)**
 
-We had to add AUTH_ENTRY_REGISTER_V2 for split registration flow  [LP-1257](https://philanthropyu.atlassian.net/browse/LP-1306)
+We had to add AUTH_ENTRY_REGISTER_V2 for split registration flow  [LP-1306](https://philanthropyu.atlassian.net/browse/LP-1306)
 
+
+## Certificate Social sharing
+
+* **/edx-platform/lms/djangoapps/certificates/views/webview.py(572)**
+
+We need to make a few changes in our core to meet the AC of [LP-1199](https://philanthropyu.atlassian.net/browse/LP-1199) We have to change certificate social sharing context so we overrode the function `_update_social_context` and used the override version at line 572 to of the mentioned file.
 
 
 
