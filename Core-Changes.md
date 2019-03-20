@@ -18,7 +18,7 @@ REF:  [LP-1270](https://philanthropyu.atlassian.net/browse/LP-1270),  [LP-1272](
 
 * **common/djangoapps/third_party_auth/pipeline.py(105)**
 
-We had to add AUTH_ENTRY_REGISTER for split registration flow  [LP-1257](https://philanthropyu.atlassian.net/browse/LP-1306)
+We had to add AUTH_ENTRY_REGISTER_V2 for split registration flow  [LP-1257](https://philanthropyu.atlassian.net/browse/LP-1306)
 
 
 
