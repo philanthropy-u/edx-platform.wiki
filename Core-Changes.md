@@ -16,6 +16,10 @@ We need to make few changes in our core to meet the AC of [LP-1257](https://phil
 We had to customize these files to customize(both the text and the styling) messages on Login and Registration pages in the case where the user continues using facebook and doesn't have a corresponding Philu account.
 REF:  [LP-1270](https://philanthropyu.atlassian.net/browse/LP-1270),  [LP-1272](https://philanthropyu.atlassian.net/browse/LP-1272)
 
+* **common/djangoapps/third_party_auth/pipeline.py(105)**
+
+We had to add AUTH_ENTRY_REGISTER for split registration flow  [LP-1257](https://philanthropyu.atlassian.net/browse/LP-1306)
+
 
 
 
