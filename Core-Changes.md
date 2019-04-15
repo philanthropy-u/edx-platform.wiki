@@ -28,6 +28,12 @@ We had to add AUTH_ENTRY_REGISTER_V2 for split registration flow  [LP-1306](http
 We need to make a few changes in our core to meet the AC of [LP-1199](https://philanthropyu.atlassian.net/browse/LP-1199) We have to change certificate social sharing context so we overrode the function `_update_social_context` and used the override version at line 572 to of the mentioned file.
 
 
+## Change Imports for teams creation serializers
+
+* **/edx-platform/lms/djangoapps/teams/views.py(42-49)**
+
+We need to make language and country fields manadatory to meet the AC of [LP-1346](https://philanthropyu.atlassian.net/browse/LP-1346) for that we write our serializer. After that we change core import with our serializer.
+
 
 
 
