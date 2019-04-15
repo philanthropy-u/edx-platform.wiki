@@ -49,3 +49,8 @@ We need to make language and country fields manadatory to meet the AC of [LP-134
 We need to remove Optional Characteristics text to meet the AC of [LP-1346](https://philanthropyu.atlassian.net/browse/LP-1346) for that we delete "Optional Characteristics" heading and below text.
 
 
+## Add validation for language and country for teams
+
+* **/edx-platform/lms/djangoapps/teams/static/teams/js/views/edit_team.js(156-157, 187-201)**
+
+Add front-end validation for language and country to meet the AC of [LP-1346](https://philanthropyu.atlassian.net/browse/LP-1346).
