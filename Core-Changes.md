@@ -35,6 +35,17 @@ We need to make a few changes in our core to meet the AC of [LP-1199](https://ph
 We need to make language and country fields manadatory to meet the AC of [LP-1346](https://philanthropyu.atlassian.net/browse/LP-1346) for that we write our serializer. After that we change core import with our serializer.
 
 
+## Change Imports for teams creation serializers
 
+* **/edx-platform/lms/djangoapps/teams/views.py(42-49)**
+
+We need to make language and country fields manadatory to meet the AC of [LP-1346](https://philanthropyu.atlassian.net/browse/LP-1346) for that we write our serializer. After that we change core import with our serializer.
+
+
+## Remove Optional Characteristics Text from teams creation page
+
+* **/edx-platform/lms/djangoapps/teams/static/teams/templates/edit-team.underscore(31)**
+
+We need to remove Optional Characteristics text to meet the AC of [LP-1346](https://philanthropyu.atlassian.net/browse/LP-1346) for that we delete "Optional Characteristics" heading and below text.
 
 
