@@ -1,5 +1,7 @@
 This page is to document all the overrides we have made to core edX code.
 
+## Changes after this are not documented for edx update
+
 ## Add python package to override teams creation serializer
 
 * **/edx-platform/lms/djangoapps/philu_overrides/teams**
