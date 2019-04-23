@@ -51,7 +51,7 @@ We need to remove Optional Characteristics text to meet the AC of [LP-1346](http
 
 
 ***
-Below are the changes after edX upgrade SPIKE
+**Below are the changes after edX upgrade SPIKE**
 ***
 
 
