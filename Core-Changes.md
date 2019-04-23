@@ -51,7 +51,7 @@ We need to remove Optional Characteristics text to meet the AC of [LP-1346](http
 
 
 ***
-
+Below are the changes after edX upgrade SPIKE
 ***
 
 
@@ -60,4 +60,4 @@ We need to remove Optional Characteristics text to meet the AC of [LP-1346](http
 * **/edx-platform/lms/djangoapps/teams/static/teams/js/views/edit_team.js(59-61, 69-71, 156-157, 187-201)**
 
 Add front-end validation for language and country to meet the AC of [LP-1346](https://philanthropyu.atlassian.net/browse/LP-1346). Add labels "(Required) *" in front of language and country field and removed "required: false" from fields initialization.
-***
+
