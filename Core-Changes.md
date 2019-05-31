@@ -61,3 +61,8 @@ We need to remove Optional Characteristics text to meet the AC of [LP-1346](http
 
 Add front-end validation for language and country to meet the AC of [LP-1346](https://philanthropyu.atlassian.net/browse/LP-1346). Add labels "(Required) *" in front of language and country field and removed "required: false" from fields initialization.
 
+## Track Event for Registration - Page 0
+
+* **/edx-platform/lms/static/js/student_account/views/FormView.js (239)**
+
+Add event tracking code to meet the AC of [LP-1431](https://philanthropyu.atlassian.net/browse/LP-1431).
