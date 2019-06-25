@@ -66,3 +66,9 @@ Add front-end validation for language and country to meet the AC of [LP-1346](ht
 * **/edx-platform/lms/static/js/student_account/views/FormView.js (239)**
 
 Add event tracking code to meet the AC of [LP-1431](https://philanthropyu.atlassian.net/browse/LP-1431).
+
+## Track GTM Event for Video
+
+* **/edx-platform/common/lib/xmodule/xmodule/js/src/video/04_video_control.js (156-166)**
+
+Updated **updateVcrVidTime** JS function to meet the requirements of [LP-1444](https://philanthropyu.atlassian.net/browse/LP-1444).
