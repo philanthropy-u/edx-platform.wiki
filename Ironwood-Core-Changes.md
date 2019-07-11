@@ -32,3 +32,12 @@ edx-opaque-keys==0.4.4              # Create and introspect course and xblock id
 >   File "/edx/app/edxapp/venvs/edxapp/local/lib/python2.7/site-packages/pip/_vendor/pkg_resources/__init__.py", line 859, in resolve
 >     raise VersionConflict(dist, req).with_context(dependent_req)
 > ContextualVersionConflict: (edx-opaque-keys 1.0.1 (/edx/app/edxapp/venvs/edxapp/lib/python2.7/site-packages), Requirement.parse('edx-opaque-keys<1.0.0,>=0.4.0'), set(['XModule']))
+
+## Removed all fields from `REGISTRATION_FIELD_ORDER`
+
+Philu is not following this order on registration page, That's why all fields from `REGISTRATION_FIELD_ORDER` has been removed. 
+
+* **lms/envs/common.py**
+
+     1.  Removed line numbers 2532-2552
+     2.  Added line number 2586
