@@ -39,5 +39,12 @@ Philu is not following this order on registration page, That's why all fields fr
 
 * **lms/envs/common.py**
 
-     1.  Removed line numbers 2532-2552
-     2.  Added line number 2586
+https://github.com/philanthropy-u/edx-platform/pull/1054
+
+## Add placeholders in RegistrationFormFactory fields
+
+Philu is using placeholders on registration page fields email, name, username, password, first_name, last_name in ficus, And we don't need to change front end behavior in ironwood for Philu. That's why we added placeholders to fields and also changed `_add_honor_code_field ` method code accordingly for this purpose.
+
+* **openedx/core/djangoapps/user_api/api.py**
+
+https://github.com/philanthropy-u/edx-platform/pull/1060
