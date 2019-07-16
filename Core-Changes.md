@@ -72,3 +72,9 @@ Add event tracking code to meet the AC of [LP-1431](https://philanthropyu.atlass
 * **/edx-platform/common/lib/xmodule/xmodule/js/src/video/04_video_control.js (156-166)**
 
 Updated **updateVcrVidTime** JS function to meet the requirements of [LP-1444](https://philanthropyu.atlassian.net/browse/LP-1444).
+
+
+## Display Due date for all XBlocks that are problem Type
+* **/common/lib/xmodule/xmodule/vertical_block.py (Changes on line# 15, 62, 76)
+
+Updated **vertical_block.py** to meet the needs of [LP-1417](https://github.com/philanthropy-u/edx-platform/pull/1065)
