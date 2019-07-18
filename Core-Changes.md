@@ -1,5 +1,30 @@
 # Changes made in edX core
 
+
+## Title: how to document a core change
+This is a description of the core change
+##### Why this core change is inevitable?
+The reason why this core change is inevitable.
+##### Why you can't move this change to `philu_overrides`?
+The reason why this core change can't be moved to philu_overrides.
+##### Link of the ticket?
+[LP-XXXX](https://philanthropyu.atlassian.net/browse/LP-XXXX)
+##### Link of the PR?
+[PR](https://philanthropyu.atlassian.net/browse/LP-XXXX)
+*****
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Tinymce visual editor
 We need to make few changes in our core to meet the AC of [LP-1257](https://philanthropyu.atlassian.net/browse/LP-1257)
 1. common/lib/xmodule/xmodule/js/src/html/edit.coffee **(add heading1, heading2, custom body classes, plugins and enabled menubar)** 
