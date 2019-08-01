@@ -103,3 +103,9 @@ Updated **updateVcrVidTime** JS function to meet the requirements of [LP-1444](h
 * **/common/lib/xmodule/xmodule/vertical_block.py (Changes on line# 15, 62, 76)
 
 Updated **vertical_block.py** to meet the needs of [LP-1417](https://github.com/philanthropy-u/edx-platform/pull/1065)
+
+
+## Add new page url for cms -> auto-rerun functionality
+* ** cms/urls.py url(r'', include('openedx.features.cms.urls')), (Changes on line# 70)
+
+Updated **urls.py** to meet the needs of [LP-1499](https://github.com/philanthropy-u/edx-platform/pull/1499)
