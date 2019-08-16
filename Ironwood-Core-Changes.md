@@ -1,4 +1,40 @@
-# Changes made in edX core
+# Changes made in edX Ironwood core
+
+## Title: how to document a core change
+This is a description of the core change
+##### Why this core change is inevitable?
+The reason why this core change is inevitable.
+##### Why you can't move this change to `philu_overrides`?
+The reason why this core change can't be moved to philu_overrides.
+##### Link of the ticket?
+[LP-XXXX](https://philanthropyu.atlassian.net/browse/LP-XXXX)
+##### Link of the PR?
+[PR](https://philanthropyu.atlassian.net/browse/LP-XXXX)
+*****
+
+
+
+## Title: Make a task for enrollment in pending courses
+We had made a task for enrollment in pending courses in our ficus code, but ironwood implemented this code directly in `common/djangoapps/studnet/models.py`'s method `user_post_save_callback(663 to 679)` so we moved this code in `philu_overrides` and made a task. Imported this task in the core file and used it with delay.
+##### Why this core change is inevitable?
+Because this task was made during registration optimization story of Philu, so in ironwood, we've to retain it. 
+##### Why you can't move this change to `philu_overrides`?
+This change is in `philu_overrides` but we have to use the code in overrides in core so in core there is just an import and use of this import.
+##### Link of the ticket?
+[LP-1514](https://philanthropyu.atlassian.net/browse/LP-1514)
+##### Link of the PR?
+[PR](https://github.com/philanthropy-u/edx-platform/pull/1069)
+*****
+
+
+
+
+
+
+
+
+
+
 
 ## edx-opaque-keys version issue
 
