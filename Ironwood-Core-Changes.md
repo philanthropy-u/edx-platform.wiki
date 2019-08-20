@@ -19,7 +19,7 @@ Becuase edX is redirecting a user to its own settings, we've to redirect the use
 ##### Why you can't move this change to `philu_overrides`?
 Just a line change if we will take the whole view in overrides still there would be two core changes one for import and other for the usage of that import.
 ##### Link of the ticket?
-[LP-1522](https://philanthropyu.atlassian.net/browse/LP-1522)
+[LP-1523](https://philanthropyu.atlassian.net/browse/LP-1523)
 ##### Link of the PR?
 [PR](https://philanthropyu.atlassian.net/browse/LP-XXXX)
 *****
