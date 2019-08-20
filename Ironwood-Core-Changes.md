@@ -12,7 +12,17 @@ The reason why this core change can't be moved to philu_overrides.
 [PR](https://philanthropyu.atlassian.net/browse/LP-XXXX)
 *****
 
-
+## Title: Update redirection url
+update redirection urls to philu account setting which is 'update_account_settings'
+##### Why this core change is inevitable?
+Becuase edX is redirecting a user to its own settings, we've to redirect the user to philu's settings
+##### Why you can't move this change to `philu_overrides`?
+Just a line change if we will take the whole view in overrides still there would be two core changes one for import and other for the usage of that import.
+##### Link of the ticket?
+[LP-1522](https://philanthropyu.atlassian.net/browse/LP-1522)
+##### Link of the PR?
+[PR](https://philanthropyu.atlassian.net/browse/LP-XXXX)
+*****
 
 ## Title: Make a task for enrollment in pending courses
 We had made a task for enrollment in pending courses in our ficus code, but ironwood implemented this code directly in `common/djangoapps/studnet/models.py`'s method `user_post_save_callback(663 to 679)` so we moved this code in `philu_overrides` and made a task. Imported this task in the core file and used it with delay.
@@ -23,7 +33,7 @@ This change is in `philu_overrides` but we have to use the code in overrides in 
 ##### Link of the ticket?
 [LP-1514](https://philanthropyu.atlassian.net/browse/LP-1514)
 ##### Link of the PR?
-[PR](https://github.com/philanthropy-u/edx-platform/pull/1069)
+[PR](https://github.com/philanthropy-u/edx-platform/pull/1117)
 *****
 
 
