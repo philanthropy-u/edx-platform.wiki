@@ -88,9 +88,9 @@ Add front-end validation for language and country to meet the AC of [LP-1346](ht
 
 ## Track Event for Registration - Page 0
 
-* **/edx-platform/lms/static/js/student_account/views/FormView.js (239)**
+* **/edx-platform/lms/static/js/student_account/views/RegisterView.js (114-117)**
 
-Add event tracking code to meet the AC of [LP-1431](https://philanthropyu.atlassian.net/browse/LP-1431).
+Add event tracking code to meet the AC of [LP-1431](https://philanthropyu.atlassian.net/browse/LP-1431) & [LP-1549](https://philanthropyu.atlassian.net/browse/LP-1549).
 
 ## Track GTM Event for Video
 
