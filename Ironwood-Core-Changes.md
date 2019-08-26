@@ -36,16 +36,6 @@ This change is in `philu_overrides` but we have to use the code in overrides in 
 [PR](https://github.com/philanthropy-u/edx-platform/pull/1117)
 *****
 
-
-
-
-
-
-
-
-
-
-
 ## edx-opaque-keys version issue
 
 We need to restrict version for edx-opaque-keys to resolve this issue
@@ -94,3 +84,29 @@ Philu is using placeholders on registration page fields email, name, username, p
 * **openedx/core/djangoapps/user_api/api.py**
 
 https://github.com/philanthropy-u/edx-platform/pull/1060
+
+
+## Title: Change LMS_BASE and CMS_BASE urls
+We have changed LMS_BASE and CMS_BASE urls to `local.philanthropyu.org:18000`and `local.philanthropyu.org:18010` respectively.
+- cms/envs/devstack_docker.py
+- lms/envs/devstack_docker.py
+##### Why you can't move this change to `philu_overrides`?
+These are settings used to run lms and cms server. So it can't be moved to `philu_overrides`
+##### Link of the ticket?
+[LP-1555](https://philanthropyu.atlassian.net/browse/LP-1555)
+##### Link of the PR?
+[PR](https://github.com/philanthropy-u/edx-platform/pull/1130)
+*****
+
+
+## Title: Change import `CommerceConfiguration`
+We changed this import to resolve import error.
+- lms/djangoapps/commerce/utils.py
+
+##### Why you can't move this change to `philu_overrides`?
+This is just a import change to resolve import error.
+##### Link of the ticket?
+[LP-1555](https://philanthropyu.atlassian.net/browse/LP-1555)
+##### Link of the PR?
+[PR](https://github.com/philanthropy-u/edx-platform/pull/1130)
+*****
