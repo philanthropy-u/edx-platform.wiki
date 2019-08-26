@@ -1,7 +1,8 @@
 # Changes made in edX Ironwood core
 
 ## Title: how to document a core change
-This is a description of the core change
+This is a description of the core change. Please also include file path.
+- path/of/file1
 ##### Why this core change is inevitable?
 The reason why this core change is inevitable.
 ##### Why you can't move this change to `philu_overrides`?
