@@ -13,6 +13,20 @@ The reason why this core change can't be moved to philu_overrides.
 [PR](https://philanthropyu.atlassian.net/browse/LP-XXXX)
 *****
 
+
+## Add `passed` in context for philu theme 
+- lms/djangoapps/courseware/views/views.py
+##### Why this core change is inevitable?
+Philu theme template needs this in context to show Request/View Certificate Button.
+##### Why you can't move this change to `philu_overrides`?
+This is only passing a single variable in context.
+##### Link of the ticket?
+No ticket has been created for this. It was an issue reported by QA while testing edX upgrade(ironwood)
+##### Link of the PR?
+[Fix Request and Generate User Certificate Issue](https://github.com/philanthropy-u/edx-platform/pull/1170/)
+*****
+
+
 ## Title: Update redirection url
 update redirection urls to philu account setting which is 'update_account_settings'
 ##### Why this core change is inevitable?
