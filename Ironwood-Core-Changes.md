@@ -14,6 +14,19 @@ The reason why this core change can't be moved to philu_overrides.
 *****
 
 
+## Remove code to hide password field in case of registration through third party auth providers. 
+- openedx/core/djangoapps/user_api/api.py
+##### Why this core change is inevitable?
+PhilU requires password even in case of registration through third party auth providers.
+##### Why you can't move this change to `philu_overrides`?
+We only remove the code to hide password field.
+##### Link of the ticket?
+No ticket has been created for this. It was an issue reported by QA while testing edX upgrade(ironwood)
+##### Link of the PR?
+[Show password field in case of registration via third party auth providers](https://github.com/philanthropy-u/edx-platform/pull/1188/)
+*****
+
+
 ## Add `passed` in context for philu theme 
 - lms/djangoapps/courseware/views/views.py
 ##### Why this core change is inevitable?
