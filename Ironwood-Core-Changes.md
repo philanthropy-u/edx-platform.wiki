@@ -144,5 +144,10 @@ This is just a import change to resolve import error.
 
 ##### Why this core change is inevitable?
 Ironwood has introduced new flow for LMS user activation, though kept old (Ficus) flow for CMS.
-In order to use old activation flow, for consistency, we need to use view specific to studio, hence updated view for `activate` url
+In order to use old activation flow, for consistency, we need to use view specific to studio, hence updated view for `activate` url.
+
+##### Link of the PR?
+[PR-1216](https://github.com/philanthropy-u/edx-platform/pull/1216)
+
+ 
 *****
