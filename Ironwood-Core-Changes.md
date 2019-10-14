@@ -138,3 +138,11 @@ This is just a import change to resolve import error.
 ##### Link of the PR?
 [PR](https://github.com/philanthropy-u/edx-platform/pull/1130)
 *****
+
+## Using CMS user activation view for LMS on ironwood 
+- edx-platform/common/djangoapps/student/urls.py line 15 to 17
+
+##### Why this core change is inevitable?
+Ironwood has introduced new flow for LMS user activation, though kept old (Ficus) flow for CMS.
+In order to use old activation flow, for consistency, we need to use view specific to studio, hence updated view for `activate` url
+*****
