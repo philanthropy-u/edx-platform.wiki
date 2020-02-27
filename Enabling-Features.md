@@ -51,3 +51,13 @@ FEATURES['ENABLE_COURSE_DISCOVERY'] = False
 3. Restart the edX server.
 
 Now you should be able to view the courses on main courses page.
+
+## Enable menu item in sidebar course overview page
+To add entry in menu item in sidebar menu on course overview page not only requires just an addition of that item in html page, but on edx you need to enable that entry from settings and than re-install edx-platform and than compile sass. Following are the steps to follow.
+1. Register your menu item in 'setup.py'
+```"my_badges = openedx.features.badging.tabs:BadgingTab"```
+2. make lms-shell
+3. source /edx/app/edxapp/vene/edxapp/bin/activate
+4. pip install -e /edx/app/edxapp/edx-platform
+5. Build assets: paver update_assets
+6. Compile Sass: ./manage.py lms --settings=devstack_docker compile_sass
