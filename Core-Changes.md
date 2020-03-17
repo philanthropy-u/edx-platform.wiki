@@ -109,3 +109,15 @@ Updated **vertical_block.py** to meet the needs of [LP-1417](https://github.com/
 * ** cms/urls.py url(r'', include('openedx.features.cms.urls')), (Changes on line# 70)
 
 Updated **urls.py** to meet the needs of [LP-1499](https://github.com/philanthropy-u/edx-platform/pull/1499)
+
+## Fix inconsistencies on LMS to enable a new reg-flow inactive user
+
+We had to make some core changes in order to fix inconsistencies appeared for inactive users in new reg-flow. Overriding of these methods is not possible as changes are deep inside edx code and overriding would also led to same amount of core change.
+
+[LP-1804](https://philanthropyu.atlassian.net/browse/LP-1804)
+
+[edx-platform PR](https://github.com/philanthropy-u/edx-platform/pull/1402)
+
+Two main core changes includes:
+1. Give access to inactive user to a course in order to allow him to enroll and unenroll from a course. 
+2. Created a new auth mixin **AllowInActiveUserAuthMixin** and used **OAuth2AuthenticationAllowInactiveUser** and **SessionAuthenticationAllowInactiveUser** instead of **OAuth2Authentication** and **SessionAuthentication** in order to allow inactive user to Get and Update Teams.Also allow inactive user with staff access for course to get and delete members in a team. 
