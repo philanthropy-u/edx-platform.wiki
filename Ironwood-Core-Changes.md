@@ -151,3 +151,13 @@ In order to use old activation flow, for consistency, we need to use view specif
 
  
 *****
+## Pytest fitxture added in root conftest.py file
+A pytest ficture `mute_signals` is added in root conftest.py file so that it can be used explicitly in Philu tests where required.
+- /conftest.py
+##### Why this core change is inevitable? Why you can't move this change to `philu_overrides`?
+The best place for fixtures which you want to use in any philu app is conftest.py file at root.
+##### Link of the ticket?
+[LP-2303](https://philanthropyu.atlassian.net/browse/LP-2303)
+##### Link of the PR?
+[PR](https://github.com/philanthropy-u/edx-platform/pull/1754)
+*****
