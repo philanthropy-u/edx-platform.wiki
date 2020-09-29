@@ -121,3 +121,16 @@ We had to make some core changes in order to fix inconsistencies appeared for in
 Two main core changes includes:
 1. Give access to inactive user to a course in order to allow him to enroll and unenroll from a course. 
 2. Created a new auth mixin **AllowInActiveUserAuthMixin** and used **OAuth2AuthenticationAllowInactiveUser** and **SessionAuthenticationAllowInactiveUser** instead of **OAuth2Authentication** and **SessionAuthentication** in order to allow inactive user to Get and Update Teams.Also allow inactive user with staff access for course to get and delete members in a team. 
+
+## Postfix import cdn_link in cms
+In `cms.envs.common` CDN_LINK is imported from `lms.envs.common`
+##### Why this core change is inevitable?
+In the unit test ticket of LP-2254, CDN_LINK had to be accessed in two places, one in the context processor, and other in the test itself. Keeping in mind the clean code standards, it was decided that CDN_LINK would be moved to `lms.djangoapps.philu_overrides.constants.py` from `lms.djangoapps.philu_overrides.context_processor.py`.
+
+Once this transition was made, CMS, upon running, started to throw an error: `edx.devstack.studio | AttributeError: 'Settings' object has no attribute 'CDN_LINK'`. The reason behind is that CMS also accesses the `lms.philu_overrides.constants.py`, file to access another constant and in the cms settings, CDN_LINK is not defined.
+##### Why you can't move this change to `philu_overrides`?
+The reason why this core change can't be moved to philu_overrides is that the change need to be made in the settings file, not the actual codebase.
+##### Link of the ticket:
+[LP-2254](https://philanthropyu.atlassian.net/browse/LP-2254)
+##### Link of the PR:
+[PR](https://philanthropyu.atlassian.net/browse/LP-1791)
