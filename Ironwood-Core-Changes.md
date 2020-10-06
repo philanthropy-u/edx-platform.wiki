@@ -160,7 +160,6 @@ The best place for fixtures which you want to use in any philu app is conftest.p
 [LP-2303](https://philanthropyu.atlassian.net/browse/LP-2303)
 ##### Link of the PR?
 [PR](https://github.com/philanthropy-u/edx-platform/pull/1754)
-*****
 
 *****
 ## Github actions and its script files added in folders on the root
