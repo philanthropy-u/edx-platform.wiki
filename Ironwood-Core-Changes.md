@@ -161,3 +161,15 @@ The best place for fixtures which you want to use in any philu app is conftest.p
 ##### Link of the PR?
 [PR](https://github.com/philanthropy-u/edx-platform/pull/1754)
 *****
+
+*****
+## Github actions and its script files added in folders on the root
+- Added yml files for actions in `.github/workflows/` at root of the project
+- Added script files in `philu_actions/scripts/` at root of the project
+##### Why this core change is inevitable? Why you can't move this change to `philu_overrides`?
+These files are required, `.github/workflows/` cannot be moved anywhere else.
+##### Link of the ticket?
+[LP-2382](https://philanthropyu.atlassian.net/browse/LP-2382)
+##### Link of the PR?
+[PR](https://github.com/philanthropy-u/edx-platform/pull/1799)
+*****
