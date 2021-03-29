@@ -134,3 +134,5 @@ The reason why this core change can't be moved to philu_overrides is that the ch
 [LP-2254](https://philanthropyu.atlassian.net/browse/LP-2254)
 ##### Link of the PR:
 [PR](https://philanthropyu.atlassian.net/browse/LP-1791)
+
+### [LP-2452 User is unable to get specialization certificate.](https://github.com/philanthropy-u/edx-platform/wiki/LP-2452-User-is-unable-to-get-specialisation-certificate.)
