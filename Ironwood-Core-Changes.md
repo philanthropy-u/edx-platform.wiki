@@ -187,3 +187,11 @@ Because of the bug in the `award_program_certificates` task, we have to make few
 
 [Here](https://github.com/philanthropy-u/edx-platform/pull/1892) is the PR under which we have made these changes.
 *****
+[LP-2613](https://philanthropyu.atlassian.net/browse/LP-2613)
+
+Changed `py2neo==3.1.2` to `-e git+https://github.com/technige/py2neo.git@py2neo-3.1.2#egg=py2neo==3.1.2` in all edx requrement files
+
+**What you have changed**
+
+This change cannot be averted. Using `py2neo==3.1.2` breaks edx setup specially pipelines. See context of [LP-2613](https://philanthropyu.atlassian.net/browse/LP-2613) for detail.
+*****
