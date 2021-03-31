@@ -173,7 +173,6 @@ These files are required, `.github/workflows/` cannot be moved anywhere else.
 [PR](https://github.com/philanthropy-u/edx-platform/pull/1799)
 *****
 
-*****
 [LP-2452](https://philanthropyu.atlassian.net/browse/LP-2452)
 
 Because of the bug in the `award_program_certificates` task, we have to make few core changes in the below mentioned files.
