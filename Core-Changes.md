@@ -135,10 +135,8 @@ The reason why this core change can't be moved to philu_overrides is that the ch
 ##### Link of the PR:
 [PR](https://philanthropyu.atlassian.net/browse/LP-1791)
 
-### [LP-2452 User is unable to get specialization certificate.](https://github.com/philanthropy-u/edx-platform/wiki/LP-2452-User-is-unable-to-get-specialisation-certificate.)
-
 ***
-[LP-2452](https://philanthropyu.atlassian.net/browse/LP-2452)
+### [LP-2452 User is unable to get specialization certificate.](https://github.com/philanthropy-u/edx-platform/wiki/LP-2452-User-is-unable-to-get-specialisation-certificate.)
 
 Because of the bug in the `award_program_certificates` task, we have to make few core changes in the below mentioned files.
 
